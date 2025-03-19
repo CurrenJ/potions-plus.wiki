@@ -22,10 +22,10 @@ The **Sanguine Altar** shows and identifies a potion ingredient to you. Place it
 _Note: Each ingredient maps to some other unique ingredient, so you can discover all ingredients by "following the chain"._
 
 # Precision Dispenser
-The precision dispenser is identical to the vanilla dispenser, except that it has no uncertainty in it's projectile trajectory. Fired projectiles take the same path and land in the same place every time.
+The **Precision Dispenser** is identical to the vanilla **Dispenser**, except that it has no uncertainty in it's projectile trajectory. Fired projectiles take the same path and land in the same place every time.
 
 # Potion Beacon
-The potion beacon is 
+The **Potion Beacon** is a block that broadcasts the effects of a potion to all nearby entities. Right click with a potion to consume it and feed its effects into the beacon. To craft the **Potion Beacon**, you will need **Uranium Ingots**.
 
 ### Uranium
 **Uranium Ore** can be found deep in the overworld, though it is very rare. In order to mine it, you will need **Sulfuric Acid**.
