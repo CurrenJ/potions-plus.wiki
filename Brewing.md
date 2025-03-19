@@ -1,6 +1,6 @@
 # Brewing Cauldron
 ### How To Obtain
-Using blaze powder on a cauldron full of water placed in the world will convert it into a Brewing Cauldron. The Brewing Cauldron is where all Potions Plus brewing recipes can be crafted, though you will have to discover the right ingredients! 
+Using Blaze Powder on a cauldron full of water placed in the world will convert it into a Brewing Cauldron. The Brewing Cauldron is where all Potions Plus brewing recipes can be crafted, though you will have to discover the right ingredients! 
 
 ### How It Works
 Potion recipes for the Brewing Cauldron are randomized per world-seed. Look out for potion ingredients that you find throughout the world, and hover over them to examine any info you have unlocked about that ingredient.
@@ -8,7 +8,7 @@ Potion recipes for the Brewing Cauldron are randomized per world-seed. Look out 
 # Abyssal Trove
 The Abyssal Trove stores potion ingredients. Shift right-click on the block to link to the knowledge contained within. Any ingredients placed within the abyssal trove will have their icon revealed in the item's tooltip. 
 
-### Brewing Your First Potion
+# Brewing Your First Potion
 Fill your Trove, follow the item tooltips, and brew the ingredients with an Awkward Potion to discover your first potion. Keep in mind that the Brewing Cauldron requires a hot block underneath it in order to operate. You may also discover ingredients that allow you to extend the duration of potions or increase their power level. These are not mutually exclusive, and both properties may be upgraded multiple times.
 
 ### More Brewing Cauldron Functions
@@ -21,4 +21,14 @@ The Sanguine Altar shows and identifies a potion ingredient to you. Place it dow
 
 _Note: Each ingredient maps to some other unique ingredient, so you can discover all ingredients by "following the chain"._
 
+# Precision Dispenser
+The precision dispenser is identical to the vanilla dispenser, except that it has no uncertainty in it's projectile trajectory. Fired projectiles take the same path and land in the same place every time.
 
+# Potion Beacon
+The potion beacon is 
+
+### Uranium
+Uranium Ore can be found deep in the overworld, though it is very rare. In order to mine it, you will need sulfuric acid.
+
+### Sulfur & Sulfuric Acid
+Sulfuric Nether Quartz can be found infrequently as part of Nether Quartz patches in the Nether. Sulfuric Acid can be brewed in the Brewing Cauldron by combining a Sulfur Shard with a Water Bottle.
