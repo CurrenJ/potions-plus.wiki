@@ -10,3 +10,6 @@ The **Particle Emitter** is a decorative block that emits particles in an area a
 
 ### Clothesline
 The **Clothesline **is small but mighty crafting station. Right-click with items on either post to place them on the **Clothesline**, and right-click with an empty hand to remove items. To create a **Clothesline**, right-click two in-line oak fences with a **String**.
+
+### Dense Diamond Ore
+Rumour has it that some caverns contain doubly good diamond deposits, although they nearly blend into the surrounding stones. Keep your eyes peeled!
