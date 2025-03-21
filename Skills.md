@@ -7,6 +7,8 @@ As you play in your world, you will earn experience towards various Skills by pe
 ### Skill Journals
 The Skill Journals are the interface to all Skills-related settings and information. Craft them by combining three Books. Right-click the Skill Journals block to open the menu. When you have unlocked abilities by leveling up your skills, they will appear in this menu. You may also view rewards for upcoming Skill levels in this menu.
 
+Abilities can be enabled/disabled by clicking them. Some abilities can have their strength adjusted with the increase and decrease buttons on either side.
+
 ## Mining
 ## Woodcutting
 ## Swordsmanship
