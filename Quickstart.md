@@ -4,7 +4,8 @@ Five steps to your first discovered potion.
 
 ## 1. Build a Brewing Cauldron
 
-Place a vanilla **Cauldron**, fill it with water, and use **Blaze Powder** on it. It becomes a **Brewing Cauldron** — the only place Potions Plus recipes can be brewed.
+Place a vanilla **Cauldron**, fill it with water, and use **Blaze Powder** on it. It becomes a **Brewing Cauldron**. 
+The Brewing Cauldron is the only place Potions Plus recipes can be brewed.
 
 It needs a heat source directly underneath: fire, lava, a magma block, a lava cauldron, or a (soul) campfire. No heat, no brewing — check the block's status icon if you're not sure it's lit.
 
