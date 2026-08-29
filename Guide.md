@@ -2,7 +2,7 @@
 
 _More potions. Better brewing. Most fun._
 
-Potions Plus rebuilds brewing around one idea: **the recipes are secret, and they're different every world.** The **Brewing Cauldron** replaces the vanilla brewing stand as the exclusive way to make Potions Plus potions, and the ingredients that work on a given world will be obvious - you have to deduce and discover them using the tools the mod gives you. Everything else in the mod either feeds that discovery loop or gives you something to do with a potion once you've cracked it.
+Potions Plus rebuilds brewing around one idea: **the recipes are secret, and they're different every world.** The **Brewing Cauldron** replaces the vanilla brewing stand as the exclusive way to make Potions Plus potions, and the ingredients that work on a given world will be obvious; you have to deduce and discover them using the tools the mod gives you. Everything else in the mod either feeds that discovery loop or gives you something to do with a potion once you've cracked it.
 
 New to the mod? Read the **[Quickstart](Quickstart)** first. This page covers everything in depth.
 
