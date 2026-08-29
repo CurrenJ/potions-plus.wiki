@@ -10,5 +10,5 @@ Want the full picture of every block, item, and mechanic? Read the **[Guide](Gui
 
 ## Pages
 
-- **[Quickstart](Quickstart)** — the fastest path to your first discovered potion
-- **[Guide](Guide)** — comprehensive reference for every mechanic in the mod
+- **[Quickstart](Quickstart)** - the fastest path to your first discovered potion
+- **[Guide](Guide)** - comprehensive reference for every mechanic in the mod
