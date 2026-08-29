@@ -57,7 +57,7 @@ Three blocks exist purely to help you crack the seeded recipes.
 
 Craft: `Soul Soil, Amethyst Block, Soul Sand` in a ring pattern (`OSO / SAS / OSO`).
 
-The **Abyssal Trove** is your ingredient knowledge base — shift-right-click it to open the knowledge screen. Any brewing ingredient you drop into it has its icon revealed in tooltips from then on, even before you know its use. It's purely informational, but it's how you keep track of what you've learned across a world.
+The **Abyssal Trove** is your ingredient knowledge base; right-click it to open the knowledge screen. Any brewing ingredient you drop into it has its icon revealed in tooltips from then on, even before you know its use. It's purely informational, but it's how you keep track of what you've learned across a world.
 
 ### Herbalist's Lectern
 
@@ -75,11 +75,14 @@ Every ingredient maps to exactly one other ingredient of its tier, so if you fol
 
 ## Brewing Knowledge
 
-Your progress is tracked per-world and per-player:
+Your progress is tracked per-world and per-player by linkage to a placed Abyssal Trove:
 
 - Unidentified ingredients show a tooltip reading *"The Abyssal Trove whispers..."* until you've discovered what they're for.
+- Adding an item to your abyssal trove reveals that ingredient in tooltips
 - Discovering a new ingredient's use triggers a chat message ("You tingle with alchemical knowledge...", etc.) and is remembered permanently in that world.
 - Ingredients are tiered **common** or **rare** — the Sanguine Altar and the Trove both respect this tiering when helping you deduce recipes.
+
+Shift-right-click an Abyssal Trove to pair to it as your primary source of ingredient knowledge.
 
 ## Amplifying & Extending Potions
 
@@ -208,5 +211,3 @@ Potions Plus adds a batch of unique mob effects on top of the vanilla ones you c
 | **Soul Mate** | Two entities with this effect share a portion of healing and damage received with each other — 25% / 50% / 75% at levels 1/2/3. |
 | **Flying Time** | Accelerates the world's tick rate around the effect. |
 | **Bouncing** | Falls turn into bounces instead of fall damage — higher levels bounce higher. |
-
-Plus two structural "fake" potions used internally by the recipe system — **Any Potion** and **Any Other Potion** — which you'll never brew directly; they're wildcards recipes use to match "any potion" as an ingredient (for merging, splashing, etc.).
