@@ -10,7 +10,7 @@ It needs a heat source directly underneath: fire, lava, a magma block, a lava ca
 
 ## 2. Build an Abyssal Trove
 
-Craft and place an **Abyssal Trove**. This block is your ingredient encyclopedia — shift-right-click it to open its knowledge screen. Any potion ingredient you drop into it gets its icon revealed everywhere, including in item tooltips, even before you know what it's for.
+Craft and place an **Abyssal Trove**. This block is your ingredient encyclopedia — right-click it to open its knowledge screen. Any potion ingredient you drop into it gets its icon revealed everywhere, including in item tooltips, even before you know what it's for.
 
 ## 3. Go gather
 
