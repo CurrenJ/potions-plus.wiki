@@ -33,7 +33,7 @@ Place a vanilla **Cauldron**, fill it with water, then use **Blaze Powder** on i
 
 It needs a heat source directly beneath it to operate: **fire, lava, a magma block, a lava cauldron, a campfire, or a soul campfire**. If it isn't heated, the block shows a "no heat" status icon and nothing will brew.
 
-The Brewing Cauldron can craft every recipe the vanilla brewing stand could, plus it's the *only* place Potions Plus potions can be made. Recipes are **randomized per world seed** — the ingredients that brew a given potion on your world won't work on someone else's. Figuring them out is the whole game; see [The Deduction Triad](#the-deduction-triad) below.
+The Brewing Cauldron can craft every recipe the vanilla brewing stand could, plus it's the *only* place Potions Plus potions can be made. Recipes are **randomized per world seed**; the ingredients that brew a given potion on your world won't work on someone else's. No two unique worlds will have the same potion recipes. Figuring them out is the whole game; see [The Deduction Triad](#the-deduction-triad) below.
 
 A handful of cauldron recipes are **fixed** (the same on every world), since they're general-purpose conveniences rather than part of the discovery puzzle:
 
